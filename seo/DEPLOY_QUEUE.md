@@ -4,7 +4,7 @@ mainにマージされたSEO改善は、`vercel --prod`による手動デプロ�
 
 | PR | status | target_urls | expected_html_marker | verify_command |
 |---|---|---|---|---|
-| (このPR作成後にURLを追記) | open | /service | `<a href="/sns-management"`, `<a href="/website-production"`, `<a href="/aio"` が `/service` のHTMLに含まれる。MEO事業の`<a>`が`href="/meo"`になっている | `curl -sL https://clearai.jp/service \| grep -oE 'href="/(sns-management\|website-production\|aio\|meo)"'` |
+| https://github.com/kante0218/clearai-corporate/pull/75 | open (draft) | /service | `<a href="/sns-management"`, `<a href="/website-production"`, `<a href="/aio"` が `/service` のHTMLに含まれる。MEO事業の`<a>`が`href="/meo"`になっている | `curl -sL https://clearai.jp/service \| grep -oE 'href="/(sns-management\|website-production\|aio\|meo)"'` |
 
 ## メモ
 
