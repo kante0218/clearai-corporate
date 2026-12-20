@@ -116,7 +116,7 @@ export default function ServicePage() {
       <PageHeader
         kicker="Service"
         title="事業内容"
-        description="AIを現場で動く形にするために、4つの事業でご支援しています。どれが合うか決まっていない段階でも構いません。課題を伺って、そもそも取り組むべきかどうかからご相談に乗ります。"
+        description="AIを現場で動く形にするために、7つの事業でご支援しています。どれが合うか決まっていない段階でも構いません。課題を伺って、そもそも取り組むべきかどうかからご相談に乗ります。"
         crumbs={[{ label: "ホーム", href: "/" }, { label: "事業内容" }]}
       />
 

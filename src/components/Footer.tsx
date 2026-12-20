@@ -22,6 +22,9 @@ export default function Footer() {
     { label: f.services.robotRental, href: "/robot-rental" },
     { label: f.services.training, href: "/training/codex" },
     { label: f.services.webMarketing, href: "/web-marketing" },
+    { label: f.services.sns, href: "/sns-management" },
+    { label: f.services.websiteProduction, href: "/website-production" },
+    { label: f.services.aiConsulting, href: "/aio" },
   ];
 
   const company = [
